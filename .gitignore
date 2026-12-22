@@ -1,0 +1,13 @@
+# Simplicity Studio 5 / Eclipse build outputs
+build/
+.metadata/
+.settings/
+.launches/
+autogen/
+config/validation/
+# VS Code and Python
+.vscode/.ropeproject/
+.venv/
+__pycache__/
+Thumbs.db
+Desktop.ini
